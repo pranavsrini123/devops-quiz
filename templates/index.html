@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud + DevOps Quiz App</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main id="landing-page" class="landing-page">
+    <div class="landing-card">
+      <p class="landing-tag">&gt;_ CLOUDOPS</p>
+      <h1 class="landing-title">Arena</h1>
+      <p class="landing-subtitle">Real-time competitive quizzes for Cloud &amp; DevOps mastery</p>
+      <div class="landing-features">
+        <span>Real-time</span>
+        <span>15 Question Types</span>
+        <span>Live Leaderboard</span>
+      </div>
+      <div class="landing-actions">
+        <button id="student-btn" class="landing-btn student">JOIN QUIZ</button>
+      </div>
+    </div>
+  </main>
+
+  <main id="game-page" class="container game-shell hidden">
+    <section id="start-screen" class="start-screen">
+      <h2>Start Quiz</h2>
+      <p>Enter your name to join the challenge.</p>
+      <div class="start-row">
+        <input id="player-name" type="text" placeholder="Your name" maxlength="20" />
+        <button id="start-btn">Start Quiz</button>
+      </div>
+    </section>
+
+    <header class="topbar">
+      <div class="brand">
+        <h1>CloudOps Blitz</h1>
+        <p>Quizizz-style challenge mode</p>
+      </div>
+      <div class="hud">
+        <div class="pill">Score: <span id="score-value">0</span></div>
+        <div class="pill">Streak: <span id="streak-value">0</span></div>
+        <div class="pill timer">Time: <span id="timer-value">15</span>s</div>
+        <div class="pill total-timer">Total: <span id="total-timer-value">120</span>s</div>
+      </div>
+    </header>
+
+    <section class="progress-wrap">
+      <div id="progress-label">Question 1 of 10</div>
+      <div class="progress-track">
+        <div id="progress-bar"></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="quiz-card"></section>
+
+    <div class="actions">
+      <button id="next-btn" disabled>Next</button>
+    </div>
+
+    <section id="result" class="result hidden"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
